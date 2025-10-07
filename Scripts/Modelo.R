@@ -34,7 +34,7 @@ library(scales)
 install.packages("scales", dependencies = TRUE)
 
 #..........................Abriendo las bases de datos
-e1<-"C:/Users/elias/OneDrive/Jarecdata/Temas de Investigacion/Docencia/EjerciciosR/Modelo_NBI/Bases/EHPM 2024.sav"
+e1<-"C:/Users/.../EHPM 2024.sav"
 ehpm<-read_sav(e1)
 
 #..........................Explorando la base
